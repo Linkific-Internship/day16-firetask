@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f0f;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 32px;
+  color: #ff6b35;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #f0f0f0;
+}
+
+/* Auth Card */
+.auth-card {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #ff6b35;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 12px 16px;
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  color: #f0f0f0;
+  font-size: 14px;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #ff6b35;
+}
+
+input::placeholder {
+  color: #555;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  margin-bottom: 10px;
+}
+
+.btn-primary:hover {
+  background: #e55a25;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-google {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  color: #f0f0f0;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 16px;
+}
+
+.btn-google:hover {
+  background: #1a1a1a;
+}
+
+.toggle-text {
+  text-align: center;
+  font-size: 13px;
+  color: #ff6b35;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.toggle-text:hover {
+  text-decoration: underline;
+}
+
+/* User info */
+.user-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin-bottom: 20px;
+}
+
+.user-email {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.btn-signout {
+  padding: 8px 16px;
+  background: transparent;
+  color: #ff6b35;
+  border: 1px solid #ff6b35;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-signout:hover {
+  background: #ff6b35;
+  color: white;
+}
+
+/* Todo section */
+.todo-container {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.todo-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.todo-input-row input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.btn-add {
+  padding: 12px 20px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.btn-add:hover {
+  background: #e55a25;
+}
+
+/* Todo items */
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 14px 16px;
+  transition: border-color 0.2s;
+  animation: fadeIn 0.3s ease;
+}
+
+.todo-item:hover {
+  border-color: #3a3a3a;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.todo-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #ff6b35;
+  cursor: pointer;
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 14px;
+  color: #f0f0f0;
+  transition: all 0.2s;
+}
+
+.todo-text.done {
+  text-decoration: line-through;
+  color: #555;
+}
+
+.btn-delete {
+  background: none;
+  border: none;
+  color: #444;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0 4px;
+}
+
+.btn-delete:hover {
+  color: #ff4444;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #444;
+  font-size: 14px;
+  padding: 20px 0;
+}
